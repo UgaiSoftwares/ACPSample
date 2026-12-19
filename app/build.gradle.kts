@@ -9,7 +9,7 @@ repositories {
 
 dependencies {
     implementation(libs.guava)
-    implementation("com.agentclientprotocol:acp:0.34.0")
+    implementation("com.agentclientprotocol:acp:0.36.0")
     implementation("com.agentclientprotocol:acp-ktor-client:0.35.0")
     implementation("com.agentclientprotocol:acp-ktor-server:0.35.0")
     implementation("io.ktor:ktor-client-cio:3.6.2")
