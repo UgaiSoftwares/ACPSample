@@ -20,6 +20,7 @@ import com.agentclientprotocol.client.ClientSession
 import com.agentclientprotocol.common.ClientSessionOperations
 import com.agentclientprotocol.common.Event
 import com.agentclientprotocol.common.SessionCreationParameters
+import com.agentclientprotocol.common.SessionEvent
 import com.agentclientprotocol.model.ClientCapabilities
 import com.agentclientprotocol.model.ContentBlock
 import com.agentclientprotocol.model.FileSystemCapability
@@ -50,7 +51,8 @@ private class KoogLoggingSessionOps : ClientSessionOperations {
         return RequestPermissionResponse(RequestPermissionOutcome.Selected(selected))
     }
 
-    override suspend fun notify(notification: SessionUpdate, _meta: JsonElement?) {
+    override suspend fun notify(event: SessionEvent) {
+        val notification = (event as? SessionEvent.Update)?.update ?: return
         if (notification is SessionUpdate.AgentMessageChunk) {
             println("[Koog notify] ${listOf(notification.content).toKoogText()}")
         }
