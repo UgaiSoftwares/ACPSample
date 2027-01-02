@@ -13,7 +13,7 @@ dependencies {
     implementation("com.agentclientprotocol:acp-ktor-client:0.35.0")
     implementation("com.agentclientprotocol:acp-ktor-server:0.37.0")
     implementation("io.ktor:ktor-client-cio:3.6.3")
-    implementation("io.ktor:ktor-server-cio:3.6.2")
+    implementation("io.ktor:ktor-server-cio:3.6.3")
     implementation("ai.koog:agents-features-acp:1.5.0-beta")
     implementation("ai.koog:agents-features-trace:1.5.0")
     implementation("ai.koog:http-client-ktor:1.5.0")
